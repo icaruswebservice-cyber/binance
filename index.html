@@ -32,7 +32,7 @@
     label{display:block;font-size:13px;font-weight:650;margin-bottom:4px}
     input{width:100%;height:49px;border:1px solid #474d59;border-radius:10px;background:#1e2329;color:#9298a5;padding:0 12px;font-size:15px;outline:none}
     input:disabled{opacity:1;cursor:not-allowed}
-    .consent{display:flex;gap:9px;align-items:flex-start;color:#d2d5d9;font-size:13px;margin:17px 0 25px}
+    .policy-link{display:flex;gap:12px;align-items:center;color:#d2d5d9;text-decoration:none;border:1px solid #343a46;border-radius:10px;padding:15px;margin:18px 0 25px}.policy-link:hover{border-color:#fcd535}.policy-link svg{width:22px;height:22px;flex:none;stroke:#eaecef;fill:none;stroke-width:1.8}.policy-link strong{display:block;color:#eaecef}.policy-link small{display:block;color:#9298a5;font-size:12px}
     .consent input{width:16px;height:16px;margin:1px 0 0;accent-color:var(--yellow)}
     button{height:48px;width:100%;border-radius:9px;font-size:15px;font-weight:650}
     .primary{background:var(--yellow);border:0;color:#181a20}
@@ -86,8 +86,8 @@
       <h2>Welcome</h2>
       <label for="contact">Email / Phone number</label>
       <input id="contact" type="text" placeholder="Demo field — unavailable" disabled>
-      <div class="consent"><input type="checkbox" disabled><span>This is a visual prototype. No account is created and no personal information is collected.</span></div>
-      <button class="primary" type="button" disabled>Register · Demo only</button>
+      <a class="policy-link" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><span><strong>Privacy, Terms and Data Protection</strong><small>Read the privacy information and your data rights</small></span></a>
+      <button class="primary" type="button" disabled>Continue · Demo only</button>
       <div class="or">or</div>
       <button class="social" type="button" disabled><span style="color:#4285f4">G</span> Continue with Google · Demo</button>
       <button class="social" type="button" disabled><span>●</span> Continue with Apple · Demo</button>
